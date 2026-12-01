@@ -11,7 +11,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Validate config with custom errors
-        uses: dsanders11/json-schema-validate-action@v2.1.0
+        uses: dsanders11/json-schema-validate-action@v2.2.0
         with:
           schema: "https://course-quiz-lab.github.io/json-schema/v1/bank.schema.json"
           files: ./**/*.json
